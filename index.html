@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090909"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Doppel Triple Chance">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
+  <title>Doppel Triple Chance</title>
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar"><div class="brand-mark">DTC</div><div><div class="eyebrow">THE ULTIMATE DARTS CHALLENGE</div><div class="brand-title">DOPPEL <span>TRIPLE</span> CHANCE</div></div><div class="live"><i></i> LIVE ARENA</div></header>
+  <main id="app">
+    <section id="setup" class="screen setup-screen">
+      <div class="hero"><div class="hero-kicker">WILLKOMMEN IM STADION</div><h1>WER WIRD<br><span>WELTMEISTER?</span></h1><p>Triff das geforderte Doppelfeld oder Triplefeld – und sichere dir den Titel.</p></div>
+      <div class="setup-grid">
+        <div class="panel players-panel"><div class="panel-heading"><span>01 / SPIELER</span><b>TEILNEHMER</b></div><div class="add-row"><input id="playerName" maxlength="18" placeholder="Spielername eingeben" autocomplete="off"><button id="addPlayer" class="plus-btn" aria-label="Spieler hinzufügen">+</button></div><div id="playerList" class="player-list"></div><div class="hint">Spielernamen bleiben für die nächste Partie gespeichert.</div></div>
+        <div class="panel goal-panel"><div class="panel-heading"><span>02 / SPIELZIEL</span><b>CHAMPION</b></div><p class="muted">Wie viele Treffer braucht man zum Titel?</p><div class="goal-options"><button class="goal active" data-goal="5"><strong>5</strong><small>TREFFER</small></button><button class="goal" data-goal="10"><strong>10</strong><small>TREFFER</small></button><button class="goal" data-goal="15"><strong>15</strong><small>TREFFER</small></button></div><div class="goal-note">FIRST TO <b id="goalLabel">5</b> WINS</div></div>
+      </div>
+      <button id="startGame" class="primary-btn" disabled> <span>TURNIER STARTEN</span><b>➜</b></button>
+      <div class="setup-foot">OFFIZIELLE ARENA-REGELN <span>•</span> 40 MÖGLICHE ZIELE <span>•</span> EIN CHAMPION</div>
+    </section>
+
+    <section id="game" class="screen game-screen hidden">
+      <div class="game-head"><div><div class="eyebrow">LIVE WORLD CHAMPIONSHIP</div><h2>TURNIER <span>LIVE</span></h2></div><div class="head-actions"><label class="volume">🔊 <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7"></label><label class="commentator-toggle"><input id="commentator" type="checkbox" checked> <span>🎙 KOMMENTATOR</span></label><button id="undo" class="small-btn" disabled>↶ ZURÜCK</button></div></div>
+      <div class="arena-layout">
+        <div class="board-panel panel"><div class="target-banner"><div class="target-type" id="targetType">TRIPLE</div><div class="target-number" id="targetNumber">20</div><div class="target-sub">DEIN ZIEL. DEIN MOMENT.</div></div><div id="dartboard" class="dartboard-wrap" aria-label="Dartboard mit markiertem Zielfeld"></div><div class="target-caption" id="targetCaption">TRIPLE 20</div><div class="players-hit board-hit"><div class="hit-heading"><span>WER HAT GETROFFEN?</span><small>SPIELERNAMEN ANTIPPEN</small></div><div id="hitButtons" class="hit-buttons"></div></div></div>
+        <div class="side-panel">
+          <div class="panel scoreboard"><div class="panel-heading"><span>CHAMPIONSHIP</span><b>RANGLISTE</b></div><div id="ranking" class="ranking"></div></div>
+          <div class="panel callout"><div class="callout-label">DIE ARENA FRAGT</div><div id="announcerText">Wer holt sich den nächsten Treffer?</div><div class="callout-sub">ZIEL TREFFEN UND NAMEN ANTIPPEN</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="winner" class="screen winner-screen hidden"><div class="winner-rays"></div><div class="champion-kicker">THE CROWD GOES WILD</div><div class="trophy">🏆</div><div class="champion-label">NEUER WELTMEISTER</div><h1 id="winnerName">CHAMPION</h1><div class="winner-sub">DAS WAR DARTS-GESCHICHTE!</div><div id="finalRanking" class="final-ranking"></div><button id="newGame" class="primary-btn"><span>NÄCHSTE PARTIE</span><b>➜</b></button></section>
+    <div id="hitOverlay" class="hit-overlay hidden"><div class="hit-flash"></div><div class="hit-content"><div class="hit-small">UNGLAUBLICH!</div><div class="hit-word">TREFFER!</div><div id="hitPlayerName" class="hit-player-name">SPIELER</div><div class="hit-point">+1 PUNKT</div></div><div class="confetti" id="confetti"></div></div>
+  </main>
+  <div id="intro" class="intro-overlay"><div class="intro-lights"></div><div class="intro-logo"><div class="intro-small">WELCOME TO THE ARENA</div><div>DOPPEL <span>TRIPLE</span></div><div class="intro-chance">CHANCE</div><div class="intro-rule"></div><div class="intro-tag">THE DARTS WORLD CHAMPIONSHIP</div></div></div>
+  <div id="victoryCountdown" class="victory-countdown hidden"><div class="countdown-label">DIE ARENA HÄLT DEN ATEM AN</div><strong id="countdownNumber">3</strong></div><div id="startPlayerOverlay" class="start-player-overlay hidden"><div class="start-player-card"><small>DER STARTSPIELER IST</small><strong id="startPlayerText"></strong></div></div><div id="leaderFlash" class="leader-flash hidden">NEUER SPITZENREITER!</div>
+  <footer class="footer"><span>DOPPEL TRIPLE CHANCE</span><span>PLAY WITH HONOUR · THROW WITH PASSION</span></footer>
+  <script src="app.js"></script>
+</body></html>
