@@ -6,3 +6,5 @@
 
 /* V2 board fit and announcer control */
 .dartboard-wrap{width:min(100%,430px);max-width:430px;min-width:0}.dartboard-wrap svg{overflow:visible}.target-segment{stroke-linejoin:round}.small-btn[aria-pressed="true"]{border-color:#ed1c24;color:#fff;box-shadow:0 0 12px #ed1c2440}
+
+.next-target{display:flex;align-items:center;justify-content:center;gap:22px;width:min(100%,520px);margin:14px auto 0;padding:16px 24px;border:1px solid #ff6a6e;background:linear-gradient(100deg,#a90d14,#f3262e 55%,#a90d14);color:#fff;font:900 20px 'Barlow Condensed';letter-spacing:2px;box-shadow:0 0 25px #ed1c2455;animation:nextPulse 1.4s infinite alternate}.next-target b{font-size:25px}@keyframes nextPulse{to{box-shadow:0 0 34px #ed1c2499;transform:translateY(-1px)}}
