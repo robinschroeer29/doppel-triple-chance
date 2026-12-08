@@ -1,5 +1,5 @@
 
-const CACHE = 'dtc-v6-audio-refresh';
+const CACHE = 'dtc-v7-audio-refresh';
 
 const FILES = [
   './',
