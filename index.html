@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="de">
 <head>
@@ -26,7 +27,6 @@
         <div class="board-panel panel"><div class="target-banner"><div class="target-type" id="targetType">TRIPLE</div><div class="target-number" id="targetNumber">20</div><div class="target-sub">DEIN ZIEL. DEIN MOMENT.</div></div><div id="dartboard" class="dartboard-wrap" aria-label="Dartboard mit markiertem Zielfeld"></div><div class="target-caption" id="targetCaption">TRIPLE 20</div></div>
         <div class="side-panel">
           <div class="panel scoreboard"><div class="panel-heading"><span>CHAMPIONSHIP</span><b>RANGLISTE</b></div><div id="ranking" class="ranking"></div></div>
-          <div class="panel callout"><div class="callout-label">DIE ARENA FRAGT</div><div id="announcerText">Wer holt sich den nächsten Treffer?</div><div class="callout-sub">ZIEL TREFFEN UND NAMEN ANTIPPEN</div></div>
         </div>
       </div>
       <div class="players-hit"><div class="hit-heading"><span>WER HAT GETROFFEN?</span><small>TIPPE DEN SPIELER AN</small></div><div id="hitButtons" class="hit-buttons"></div><button id="nextTarget" class="next-target hidden" type="button">NÄCHSTES FELD <b>➜</b></button></div>
@@ -37,4 +37,5 @@
   </main>
   <footer class="footer"><span>DOPPEL TRIPLE CHANCE</span><span>PLAY WITH HONOUR · THROW WITH PASSION</span></footer>
   <script src="app.js"></script><script>const c=document.getElementById("callerToggle");let on=localStorage.getItem("dtc_caller")!=="off";function paint(){c.textContent=on?"CALLER AN":"CALLER AUS";c.setAttribute("aria-pressed",String(on));}paint();c.addEventListener("click",()=>{on=!on;localStorage.setItem("dtc_caller",on?"on":"off");paint();});</script>
-</body></html>
+</body>
+</html>
