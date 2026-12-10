@@ -1,4 +1,4 @@
-const CACHE = 'dtc-v8-all-field-voices';
+const CACHE = 'dtc-v9-all-field-voices';
 const FIELD_FILES = [
   ...Array.from({ length: 20 }, (_, i) => `./audio/doppel/doppel_${String(i + 1).padStart(2, '0')}.m4a`),
   ...Array.from({ length: 20 }, (_, i) => `./audio/triple/triple_${String(i + 1).padStart(2, '0')}.m4a`),
